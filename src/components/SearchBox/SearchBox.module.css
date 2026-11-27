@@ -1,0 +1,16 @@
+.fieldGroup {
+  display: grid;
+  grid-template-rows: auto auto;
+  font-size: 22px;
+}
+
+.label {
+  margin: 0;
+}
+
+.input {
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  max-width: 350px;
+}

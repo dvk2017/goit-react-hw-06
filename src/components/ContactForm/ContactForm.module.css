@@ -1,0 +1,45 @@
+.form {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 16px;
+  width: 380px;
+  padding: 12px;
+  border: 2px solid black;
+  border-radius: 6px;
+  font-size: 22px;
+}
+
+.fieldGroup {
+  display: grid;
+  grid-template-rows: auto auto;
+}
+
+.label {
+  margin: 0;
+}
+
+.input {
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  max-width: 350px;
+}
+
+.btn {
+  width: max-content;
+  justify-self: center;
+  padding: 6px 8px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #f0f0f0;
+}
+
+.error {
+  color: red;
+  font-size: 18px;
+  margin-top: 4px;
+}
