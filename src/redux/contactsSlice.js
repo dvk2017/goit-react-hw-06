@@ -20,6 +20,12 @@ const slice = createSlice({
   initialState: {
     items: savedContacts,
   },
+
+  //  const addContact = (newContact) => {
+  //    newContact.id = nanoid();
+  //    setContacts((prevContacts) => [...prevContacts, newContact]);
+  //  };
+
   reducers: {
     addContact(state, action) {
       state.items.push(action.payload);
