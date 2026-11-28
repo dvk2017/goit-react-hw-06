@@ -12,15 +12,17 @@ import {
   PURGE,
   REGISTER,
 } from "redux-persist";
-import storage from "redux-persist/lib/storage";
+import storageModule from "redux-persist/lib/storage";
 
 import contactsReducer from "./contactsSlice";
 import filtersReducer from "./filtersSlice";
 
+const storage = storageModule.default || storageModule;
+
 const contactsPersistConfig = {
   key: "contacts",
   storage,
-  whitelist: ["items"], // зберігаємо лише масив items, ігноруючи інші поля слайсу
+  whitelist: ["items"],
 };
 
 const persistedContactsReducer = persistReducer(

@@ -1,6 +1,6 @@
 // ContactList.jsx
 
-import { useEffect } from "react";
+//import { useEffect } from "react";
 import { useSelector } from "react-redux";
 
 import Contact from "../Contact/Contact";
@@ -10,9 +10,9 @@ export default function ContactList() {
   const contacts = useSelector((state) => state.contacts.items);
   const filter = useSelector((state) => state.filters.name);
 
-  useEffect(() => {
+  /*  useEffect(() => {
     window.localStorage.setItem("contacts", JSON.stringify(contacts));
-  }, [contacts]);
+  }, [contacts]); */
 
   const normalizedFilter = filter.toLowerCase();
   const visibleContacts = contacts.filter((contact) =>

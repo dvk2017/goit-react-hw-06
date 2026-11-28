@@ -9,16 +9,10 @@ const initialContacts = [
   { id: "id-4", name: "Annie Copeland", number: "227-91-26" },
 ];
 
-const savedContacts =
-  window.localStorage.getItem("contacts") === null ||
-  window.localStorage.getItem("contacts") === "[]"
-    ? initialContacts
-    : JSON.parse(window.localStorage.getItem("contacts"));
-
 const slice = createSlice({
   name: "contacts",
   initialState: {
-    items: savedContacts,
+    items: initialContacts,
   },
 
   reducers: {
