@@ -33,7 +33,6 @@ export default function ContactForm() {
 
   const handleSubmit = (values, actions) => {
     values.id = nanoid();
-    console.log("Form values:", values);
     dispatch(addContact(values));
     actions.resetForm();
   };
